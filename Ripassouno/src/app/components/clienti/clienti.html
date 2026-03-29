@@ -1,0 +1,30 @@
+<div class="container">
+    <h1>Clienti</h1>
+    <ng-container *ngIf="listaclienti && listaclienti.length; else bloccoelse">
+        <ul *ngFor="let cliente of listaclienti">
+            <li>{{ cliente.cognome }} {{ cliente.nome }}</li>
+            <hr>
+        </ul>
+    </ng-container>
+    <ng-template #bloccoelse>
+        <p>Nessun cliente</p>
+    </ng-template>
+</div>
+<!--
+<div class="container">
+    <h2>Clienti Esteri</h2>
+    <app-clientiesteri *ngFor="let cliente of listaclienti" [datiIn]="cliente"></app-clientiesteri>
+</div>-->
+<div class="container">
+    <h2>Clienti Esteri</h2>
+    <app-clientiesteri *ngFor="let clientestero of listaclientiesteri" [datiInC]="clientestero"></app-clientiesteri>
+</div>
+<div class="container">
+    <app-popup #pp>Messaggio</app-popup>
+    <button class="btn btn-sm btn-warning" (click)="pp.mostra()">Mostra Popup</button>
+    <app-clientiesteri #Clientiesteri></app-clientiesteri>
+    <p>Proprietà del componente figlio {{Clientiesteri?.nome}} {{Clientiesteri?.cognome}}</p>
+    <p>Proprieta del componente figlio 2 {{pp.mostramsg}}</p>
+</div>
+
+

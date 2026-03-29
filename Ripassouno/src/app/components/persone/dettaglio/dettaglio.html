@@ -1,0 +1,13 @@
+<div class="container">
+    <h2>Dettagli persona</h2>
+    <div *ngIf="persona">
+        <p>Azienda: {{persona.nome}}</p>
+        <p>Modello: {{persona.cognome}}</p>
+        <p>Velocità: {{persona.eta}}</p>
+        <button class="btn btn-sm btn-primary" (click)="persona=null">Chiudi</button>
+        
+    </div>
+    <div *ngIf="!persona">
+        <p>Seleziona un treno per vedere i dettagli.</p>
+    </div>
+</div>

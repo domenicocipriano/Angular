@@ -1,0 +1,13 @@
+<ul>
+    <li *ngFor="let news of listanews">
+        <h4 class="mt-4">{{ news.titolo }}</h4>
+        <p>{{ news.descrizione }}</p>
+        <p>Id: {{ news.id }}</p>
+        <button class="btn btn-primary btn-sm" (click)="dettaglio(news.id)">Dettagli</button>
+        <!--<button class="btn btn-danger btn-sm" (click)="elimina($event)">Elimina</button>-->
+
+    </li>
+
+
+
+</ul>

@@ -1,0 +1,14 @@
+<!--<ul>
+    <li *ngFor="let metro of listametro">
+        <h4 *ngIf="metro.tempo==0" [ngClass]="miaclasse">ID: {{ metro.idt }}</h4>
+        <p>Linea: {{ metro.linea }}</p>
+        <p>Numero di utenti in chat: {{ metro.numchatting }}</p>
+        <p>Tempo di attesa: {{ metro.tempo }} ms</p>
+    </li>
+
+</ul>
+-->
+<h1>Treni in arrivo</h1>
+<div class="listatreni">
+    <ca-metro *ngFor="let metro of listametro" [datiIn]='metro'></ca-metro>
+</div>

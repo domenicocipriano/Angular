@@ -1,0 +1,16 @@
+<div class="container">
+  <h1>Persone</h1>
+  <ng-container *ngIf="persone && persone.length; else bloccoelse">
+    <ul *ngFor="let persona of persone" [ngClass]="miaclasse">
+      <li>{{ persona.cognome }} {{ persona.nome }}</li>
+      <button class="btn btn-sm btn-primary mt-2" (click)="mostraDettaglio(persona)">apri</button>
+      <hr>
+    </ul>
+</ng-container> 
+<ng-template #bloccoelse>
+      <p [ngClass]="miaclassedue">Nessuna persona</p>
+    </ng-template>
+</div>
+<div class="container">
+  <app-dettaglio [persona]="personaselezionata"></app-dettaglio>
+</div>

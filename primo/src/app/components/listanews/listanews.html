@@ -1,0 +1,13 @@
+<div class="lista">
+    <ul>
+        <li *ngFor="let notizia of listanew" (click)="dettaglio(notizia.id)">
+            <h2>{{notizia.titolo}}</h2>
+            <p>{{notizia.descrizione}}</p>
+
+        </li>
+
+    </ul>
+
+
+
+</div>

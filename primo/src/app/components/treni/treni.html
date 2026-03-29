@@ -1,0 +1,25 @@
+<!--
+
+<div class="lista">
+    <ul>
+        <li *ngFor="let m of listatreni">
+            <h3>ID TRENO: {{m.idt}}</h3>
+            <p>LINEA METRO: {{m.linea}}</p>
+            <p>NUM. CHATTING: {{m.numchatting}}</p>
+            <p>TEMPO: {{m.tempo}}</p>
+            <button (click)="dettaglio(m.idt)">ELIMINA</button>
+            <button (click)="colora()">MODIFICA</button>
+
+        </li>
+
+    </ul>
+
+
+
+</div>
+-->
+
+<h1>Treni in arrivo</h1>
+<div class="listatreni">
+   <ca-metro *ngfor="let metro of listametro" [datiIn]="metro"></ca-metro>
+</div>

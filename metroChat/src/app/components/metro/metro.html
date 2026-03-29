@@ -1,0 +1,25 @@
+
+<p>{{ datiIn.linea }}</p>
+<p>{{ datiIn.tempo }}</p>
+
+
+<!--
+<h1>Treni in Arrivo</h1>
+<div class="listametro">
+    <ul>
+        <li *ngFor="let m of metro">
+            <h4>{{ m.idt }}</h4>
+            <p>Linea: {{ m.linea }}</p>
+            <p>Numero di utenti in chat: {{ m.numchatting }}</p>
+            <p>Tempo di attesa: {{ m.tempo }} ms</p>
+            <button class="btn-success btn-sm" [disabled]="isDisabled">invia</button>
+        </li>
+    </ul>
+</div>
+-->
+<ul>
+    <li *ngFor="let metro of listametro">
+        <h4>{{metro.linea}}</h4>
+        <p>Tempo di attesa: {{metro.tempo}} ms</p>
+    </li>
+</ul>

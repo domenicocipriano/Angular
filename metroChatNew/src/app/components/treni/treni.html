@@ -1,0 +1,32 @@
+<ul>
+    <li *ngFor="let metro of listametro">
+        <h4 *ngIf="metro.tempo==0" [ngClass]="miaclasse">{{metro.idt}}</h4>
+        <p>Linea: {{metro.linea}}</p>
+        <p>Numero di utenti in chat: {{metro.numchatting}}</p>
+        <p>Tempo di attesa: {{metro.tempo}} ms</p>
+        <button class="btn btn-success btn-sm" (click)="dettaglio(metro.linea)">invia</button>
+        <!--<button class="btn-success btn-sm" [disabled]="isDisabled">invia</button>-->
+        
+
+    </li>
+
+
+
+</ul>
+<h1>Treni in Arrivo</h1>
+<div class="listatreni">
+    <app-metro *ngFor="let metro of listametro" [listametro]="listametro" [ora]="now"></app-metro> 
+
+
+    
+    
+    <!--
+    <metro [items]="currentItems"></metro>
+    <metro [datiOggetti]="oggetti"></metro>
+    <metro [listaOggetti]="listaOggetti"></metro>
+    -->
+    
+
+    
+
+</div>

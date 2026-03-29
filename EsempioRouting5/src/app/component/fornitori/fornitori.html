@@ -1,0 +1,34 @@
+<mat-toolbar color="primary">
+  Angular Material su Angular 20
+</mat-toolbar>
+
+<button mat-raised-button color="accent">Clicca</button>
+
+
+<div class="container-fluid mt-4">  
+    <div *ngFor="let persona of persone; index as i ">
+        <!--<a routerLink="/fornitori/{{i}}">-->
+        <a [routerLink]="[{ outlets: { italiani: ['fornitori', i] } }]">
+        <h6>{{persona.nome}} {{persona.cognome}}</h6>
+        </a>
+        <hr>
+    </div>
+</div>
+
+<!--<router-outlet></router-outlet>-->
+<router-outlet name="italiani"></router-outlet>
+<div class="container-fluid mt-5">
+    <h3>Fornitori Esteri</h3>
+    <div *ngFor="let personastraniera of personestere; index as i ">
+    <!--<a routerLink="/fornitori/{{i}}">-->
+        <a [routerLink]="[{ outlets: { esteri: ['fornitori', i] } }]">
+        <h6>{{personastraniera.nome}} {{personastraniera.cognome}}</h6>
+    </a>
+    <hr>
+</div>
+</div>
+
+<!--<router-outlet></router-outlet>-->
+<router-outlet name="esteri"></router-outlet>
+
+

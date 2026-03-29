@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Apri la console sviluppatore</h1>
+    <script>
+        async function recuperaDati(){
+            try{
+                let response = await fetch('https://jsonplaceholder.typicode.com/posts');
+                if(!response.ok){
+                    throw new Error("Errore "+response.status);
+                }
+                let dati = await response.json();
+                console.log(dati);
+            }catch(errore){
+                console.error("Errore nella richiesta: "+errore);
+            }
+            
+            
+        }
+        console.log("inizio programma");
+        recuperaDati();
+        console.log("fine programma");
+
+    </script>
+</body>
+</html>
